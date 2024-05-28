@@ -12,13 +12,13 @@
 
 ## 설정 완료
 ### 설정 완료시 폴더 모습
-####폴더
-#####ㄴOpenVoice
-#####ㄴhangulize
-#####ㄴcheckpoints
-#####ㄴprocessed
-#####ㄴresources
-#####ㄴTeamProject.py
+#### 폴더
+##### ㄴOpenVoice
+##### ㄴhangulize
+##### ㄴcheckpoints
+##### ㄴprocessed
+##### ㄴresources
+##### ㄴTeamProject.py
 
 ## 원하는 음성으로 발음 파일 만들기
 ### 원하는 음성을 적용시키는 방법은 2가지가 있습니다.
