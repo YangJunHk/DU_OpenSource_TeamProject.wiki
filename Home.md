@@ -7,9 +7,8 @@
 ### [OpenVoice 환경설정 in Visual Studio Code](https://github.com/Alienpups/OpenVoice/blob/main/docs/USAGE_WINDOWS.md)
 ### [hangulize 환경설정](https://github.com/sublee/hangulize/wiki/Windows-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%A7%A4%EB%89%B4%EC%96%BC)
 
-## 폴더에 OpenVoice의 checkpoints, processed, resources 폴더를 복사해서 넣어주십시오.
-
-## TeamProject.py 파일도 폴더에 넣어주십시오
+### 폴더에 OpenVoice의 checkpoints, processed, resources 폴더를 복사해서 넣어주십시오.
+### TeamProject.py 파일도 폴더에 넣어주십시오
 
 ## 설정 완료
 ### 설정 완료시 폴더 모습
